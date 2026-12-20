@@ -22,8 +22,8 @@ This is the `beaglemoo` fork of [denishartl/ghost-mcp-server](https://github.com
 This fork is run from a local clone, not from npm:
 
 ```bash
-git clone git@github.com:beaglemoo/ghost-mcp-server.git ~/Homelab/ghost-mcp-server
-cd ~/Homelab/ghost-mcp-server
+git clone git@github.com:beaglemoo/ghost-mcp-server.git ~/Homelab/MCP/ghost-mcp-server
+cd ~/Homelab/MCP/ghost-mcp-server
 npm install
 npm run build
 ```
@@ -69,7 +69,7 @@ Claude Code reads MCP servers from `~/.claude.json` (`mcpServers`). The `ghost` 
 "ghost": {
   "type": "stdio",
   "command": "node",
-  "args": ["/Users/beaglemoo/Homelab/ghost-mcp-server/build/index.js"],
+  "args": ["/Users/beaglemoo/Homelab/MCP/ghost-mcp-server/build/index.js"],
   "env": {
     "GHOST_API_URL": "https://blog.sillymoo.dev",
     "GHOST_ADMIN_API_KEY": "<id>:<secret>"
